@@ -1,0 +1,1 @@
+Explain what software is required and how another developer could prepare the project.
